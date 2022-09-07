@@ -24,7 +24,7 @@ Here, we asked the following questions:
 ## Phase 2: Prepare
 The dataset used to provide the insights for this case study was gotten from Our World in Data. It is a vast dataset that spans from the inception of the Covid-19 pandemic in late 2019 up until present day, 2022. In this phase, the necessary dataset that will be used will be researched upon, sourced, and provided for the analysis.
 
-## Guiding Questions:
+**Guiding Questions:**
 **1. Where is the dataset located?**
 The dataset is located on Our World in Data.
 

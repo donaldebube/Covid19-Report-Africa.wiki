@@ -123,7 +123,7 @@ GROUP BY location, population
 ORDER BY death_percentage DESC
 ```
 
-** Highest New Cases:** Here, I was able to get the top 5 highest new cases.
+**Highest New Cases:** Here, I was able to get the top 5 highest new cases.
 
 ```SQL
 SELECT TOP 10 location, date, new_cases
@@ -133,7 +133,7 @@ GROUP BY location, date, new_cases
 ORDER BY 3 DESC
 ```
 
-** Top 5 Countries with High Booster Shots:** Here, I was able to get the top 5 countries with High Booster Shots.
+**Top 5 Countries with High Booster Shots:** Here, I was able to get the top 5 countries with High Booster Shots.
 
 ```SQL
 SELECT location, COUNT(DISTINCT total_boosters) AS booster_shot
@@ -143,7 +143,7 @@ GROUP BY location
 ORDER BY booster_shot DESC
 ```
 
-** People Vaccinated vs Fatality Percentage:** Here, I was able to get the number of people vaccinated and also the fatality rate of the Top 10 most vaccinated countries.
+**People Vaccinated vs Fatality Percentage:** Here, I was able to get the number of people vaccinated and also the fatality rate of the Top 10 most vaccinated countries.
 
 ```SQL
 SELECT location, SUM(CAST(new_deaths as int)) AS highest_death_count, population, (SUM(CAST(new_deaths as int))/population)*100 AS fatality_percentage
@@ -153,7 +153,7 @@ GROUP BY location, population
 ORDER BY fatality_percentage DESC
 ```
 
-** Highest Covid-19 Cases:** Here, I was able to get the countries with the highest number of Covid-19 cases.
+**Highest Covid-19 Cases:** Here, I was able to get the countries with the highest number of Covid-19 cases.
 
 ```SQL
 SELECT TOP 10 location, date, new_cases
@@ -163,7 +163,7 @@ GROUP BY location, date, new_cases
 ORDER BY 3 DESC
 ```
 
-** Highest Death Percentage:** Here, I was able to get the countries with the highest death percentage.
+**Highest Death Percentage:** Here, I was able to get the countries with the highest death percentage.
 
 ```SQL
 SELECT DISTINCT  location, population, SUM(CAST(new_cases AS float)) AS total_cases, SUM(CONVERT(float,new_deaths)) AS total_deaths, (SUM(CONVERT(float,new_deaths))/SUM(CAST(new_cases AS float)))*100 AS death_percentage
@@ -173,7 +173,7 @@ GROUP BY location, population
 ORDER BY death_percentage DESC
 ```
 
-** Top 10 Highest Booster Shots vs Vaccinated Shots:** Here, I was able to get the Top 10 countries with the highest booster shots and vaccinated shots.
+**Top 10 Highest Booster Shots vs Vaccinated Shots:** Here, I was able to get the Top 10 countries with the highest booster shots and vaccinated shots.
 
 ```SQL
 SELECT location, population, MAX(new_cases) AS highest_infection_count, MAX(new_cases/population)*100 AS population_percentage

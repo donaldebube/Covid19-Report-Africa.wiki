@@ -47,8 +47,11 @@ Personally, I would have preferred that the dataset had more insightful data tha
 This phase will prepare the dataset for analysis and ensure that data has been compiled, filtered, sorted, and cleaned appropriately.
 
 **Guiding Question:**
+
 **What tools were used for the analysis?**
-Microsoft SQL Server Management Studio, VSCode and Microsoft Power BI
+* Microsoft SQL Server Management Studio
+* VSCode 
+* Microsoft Power BI
 
 **Cleaning Activities:**
 1. Download the dataset from Our World in Data platform.
@@ -75,7 +78,7 @@ These are the numerous inferences I could make from the data.
 * Top 10 Highest Booster Shots vs Vaccinated Shots
 
 **Analysis Insights:**
-* **Number of Deaths:** For this insight, I was able to get the total number of individuals who had died in Africa as a result of the pandemic.
+**Number of Deaths:** For this insight, I was able to get the total number of individuals who had died in Africa as a result of the pandemic.
 
 ```SQL
 SELECT SUM(CONVERT(int, new_deaths)) AS total_number_of_deaths
@@ -84,7 +87,7 @@ WHERE continent = 'Africa' and new_deaths IS NOT NULL
 GROUP BY continent
 ```
 
-* **Countries Affected by the Covid-19 Pandemic:** Here, I was able to get the total number of countries that were affected by Covid-19.
+**Countries Affected by the Covid-19 Pandemic:** Here, I was able to get the total number of countries that were affected by Covid-19.
 
 ```SQL
 SELECT COUNT(DISTINCT location) AS number_of_countries_affected
@@ -92,7 +95,7 @@ FROM CovidDeaths
 WHERE continent = 'Africa'
 ```
 
-* **Booster Shot Countries:** Here, I was able to get the different countries that got the booster shot.
+**Booster Shot Countries:** Here, I was able to get the different countries that got the booster shot.
 
 ```SQL
 SELECT COUNT(DISTINCT location) AS gotten_booster_shots
@@ -100,7 +103,7 @@ FROM CovidVaccinations
 WHERE continent = 'Africa' and total_boosters != 0
 ```
 
-* **Countries with the highest ICU Patients:** Here, I was able to get the countries with the highest number of ICU Patients.
+**Countries with the highest ICU Patients:** Here, I was able to get the countries with the highest number of ICU Patients.
 
 ```SQL
 SELECT location, COUNT(CONVERT(int, icu_patients)) AS total_icu_patients, population
@@ -110,7 +113,7 @@ GROUP BY location, population
 ORDER BY population DESC
 ```
 
-* **Death and Population Stats:** Here, I was able to get the top 10 countries with the highest death rate in relation to their population rate.
+**Death and Population Stats:** Here, I was able to get the top 10 countries with the highest death rate in relation to their population rate.
 
 ```SQL
 SELECT DISTINCT  location, population, SUM(CAST(new_cases AS float)) AS total_cases, SUM(CONVERT(float,new_deaths)) AS total_deaths, (SUM(CONVERT(float,new_deaths))/SUM(CAST(new_cases AS float)))*100 AS death_percentage
@@ -120,7 +123,7 @@ GROUP BY location, population
 ORDER BY death_percentage DESC
 ```
 
-*** Highest New Cases:** Here, I was able to get the top 5 highest new cases.
+** Highest New Cases:** Here, I was able to get the top 5 highest new cases.
 
 ```SQL
 SELECT TOP 10 location, date, new_cases
@@ -130,7 +133,7 @@ GROUP BY location, date, new_cases
 ORDER BY 3 DESC
 ```
 
-*** Top 5 Countries with High Booster Shots:** Here, I was able to get the top 5 countries with High Booster Shots.
+** Top 5 Countries with High Booster Shots:** Here, I was able to get the top 5 countries with High Booster Shots.
 
 ```SQL
 SELECT location, COUNT(DISTINCT total_boosters) AS booster_shot
@@ -140,7 +143,7 @@ GROUP BY location
 ORDER BY booster_shot DESC
 ```
 
-*** People Vaccinated vs Fatality Percentage:** Here, I was able to get the number of people vaccinated and also the fatality rate of the Top 10 most vaccinated countries.
+** People Vaccinated vs Fatality Percentage:** Here, I was able to get the number of people vaccinated and also the fatality rate of the Top 10 most vaccinated countries.
 
 ```SQL
 SELECT location, SUM(CAST(new_deaths as int)) AS highest_death_count, population, (SUM(CAST(new_deaths as int))/population)*100 AS fatality_percentage
@@ -150,7 +153,7 @@ GROUP BY location, population
 ORDER BY fatality_percentage DESC
 ```
 
-*** Highest Covid-19 Cases:** Here, I was able to get the countries with the highest number of Covid-19 cases.
+** Highest Covid-19 Cases:** Here, I was able to get the countries with the highest number of Covid-19 cases.
 
 ```SQL
 SELECT TOP 10 location, date, new_cases
@@ -160,7 +163,7 @@ GROUP BY location, date, new_cases
 ORDER BY 3 DESC
 ```
 
-*** Highest Death Percentage:** Here, I was able to get the countries with the highest death percentage.
+** Highest Death Percentage:** Here, I was able to get the countries with the highest death percentage.
 
 ```SQL
 SELECT DISTINCT  location, population, SUM(CAST(new_cases AS float)) AS total_cases, SUM(CONVERT(float,new_deaths)) AS total_deaths, (SUM(CONVERT(float,new_deaths))/SUM(CAST(new_cases AS float)))*100 AS death_percentage
@@ -170,7 +173,7 @@ GROUP BY location, population
 ORDER BY death_percentage DESC
 ```
 
-*** Top 10 Highest Booster Shots vs Vaccinated Shots:** Here, I was able to get the Top 10 countries with the highest booster shots and vaccinated shots.
+** Top 10 Highest Booster Shots vs Vaccinated Shots:** Here, I was able to get the Top 10 countries with the highest booster shots and vaccinated shots.
 
 ```SQL
 SELECT location, population, MAX(new_cases) AS highest_infection_count, MAX(new_cases/population)*100 AS population_percentage
@@ -181,7 +184,9 @@ ORDER BY 4 desc
 ```
 
 ## Phase 5: Share (Complete Report)
-![Covid-19 Report - Africa](https://app.powerbi.com/reportEmbed?reportId=77ba93d0-24da-444f-b993-2cb51653536b&autoAuth=true&ctid=72ca12ad-1c5b-400e-a56e-de2f46920121)
+![Covid-19 Report - Africa](https://github.com/donaldebube/Covid19-Report-Africa/blob/master/wiki_images/Covid%20Case%20Study.png)
+
+**Link to Report:** [Covid-19 Report - Africa](https://app.powerbi.com/reportEmbed?reportId=77ba93d0-24da-444f-b993-2cb51653536b&autoAuth=true&ctid=72ca12ad-1c5b-400e-a56e-de2f46920121)
 
 ## Phase 6: Act 
 **Findings of the Analysis**
@@ -202,7 +207,9 @@ The data shows the following based on my examination for the Covid-19 dataset fr
 ## Recommendations:
 The key points to take note of with regards to the Covid-19 pandemic is that:
 * People in Africa should be properly sensitized about the benefits of taking the Covid-19 vaccines. Africa is a continent with the highest level of illiteracy, this makes it harder for majority of people in Africa to fully comprehend the Covid-19 pandemic.
+
 * More vaccines and health care workers from the W.H.O should be mobilised into different African countries, so as to ensure that vaccines are properly administered to African citizens without bias.
+
 * African countries should be well equipped with state of the art medical tools and machines that can aid manage the  Covid-19 pandemic. 
 
 

@@ -25,6 +25,7 @@ Here, we asked the following questions:
 The dataset used to provide the insights for this case study was gotten from Our World in Data. It is a vast dataset that spans from the inception of the Covid-19 pandemic in late 2019 up until present day, 2022. In this phase, the necessary dataset that will be used will be researched upon, sourced, and provided for the analysis.
 
 **Guiding Questions:**
+
 **1. Where is the dataset located?**
 The dataset is located on Our World in Data.
 
@@ -49,11 +50,13 @@ This phase will prepare the dataset for analysis and ensure that data has been c
 **Guiding Question:**
 
 **What tools were used for the analysis?**
+
 * Microsoft SQL Server Management Studio
 * VSCode 
 * Microsoft Power BI
 
 **Cleaning Activities:**
+
 1. Download the dataset from Our World in Data platform.
 2. Import the different datasets into the Microsoft SQL Server Management Studio.
 3. Clean the dataset in the Microsoft SQL Server Management Studio by filtering for the particular location that is to be analysed.
@@ -186,7 +189,7 @@ ORDER BY 4 desc
 ## Phase 5: Share (Complete Report)
 ![Covid-19 Report - Africa](https://github.com/donaldebube/Covid19-Report-Africa/blob/master/wiki_images/Covid%20Case%20Study.png)
 
-**Link to Report:** [Covid-19 Report - Africa](https://app.powerbi.com/reportEmbed?reportId=77ba93d0-24da-444f-b993-2cb51653536b&autoAuth=true&ctid=72ca12ad-1c5b-400e-a56e-de2f46920121)
+**Link to Report:** [Covid-19 Report - Africa Edition](https://app.powerbi.com/view?r=eyJrIjoiODEyNjZhMjQtMmRjOC00M2ZhLWE1YWEtMDBjN2VlMTM0ODI4IiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9&pageName=ReportSectionfb3b92e464b6bd717c6f)
 
 ## Phase 6: Act 
 **Findings of the Analysis**

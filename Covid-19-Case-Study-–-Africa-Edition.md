@@ -5,8 +5,7 @@ Coronavirus disease 2019 (COVID-19) is defined as illness caused by a novel coro
 In this case study, I focused on telling the Covid-19 African story with regards to whether or not Africa handled the outbreak efficiently.
 
 ## Problem Statement:
-The dataset comprises of the different data that was collated from all the countries in the world with regards to Covid-19. 
-The aim of this case study is to identify the countries that handled the pandemic efficiently and the countries that didn’t. That way we are able to identify the countries that lacked the necessary resources to combat the pandemic.
+The dataset comprises the different data that was collated from all the countries in the world concerning Covid-19. This case study aims to identify the countries that handled the pandemic efficiently and the countries that didn’t. That way we can identify the countries that lacked the necessary resources to combat the pandemic.
 
 ## Phase 1: Ask
 Here, we asked the following questions:

@@ -207,12 +207,13 @@ The data shows the following based on my examination for the Covid-19 dataset fr
 * Total vaccinated and Total booster diverged the most when the location was Zimbabwe, when total vaccinated were 284 higher than total booster.
 
 ## Recommendations:
-The key points to take note of with regards to the Covid-19 pandemic is that:
-* People in Africa should be properly sensitized about the benefits of taking the Covid-19 vaccines. Africa is a continent with the highest level of illiteracy, this makes it harder for majority of people in Africa to fully comprehend the Covid-19 pandemic.
+**The key points to take note of concerning the Covid-19 pandemic from the final report below are:**
 
-* More vaccines and health care workers from the W.H.O should be mobilised into different African countries, so as to ensure that vaccines are properly administered to African citizens without bias.
+* People in Africa should be properly sensitized about the benefits of taking the Covid-19 vaccines. Africa is a continent with the highest level of illiteracy, this makes it harder for the majority of people in Africa to fully comprehend the Covid-19 pandemic.
 
-* African countries should be well equipped with state of the art medical tools and machines that can aid manage the  Covid-19 pandemic. 
+* More vaccines and health care workers from the W.H.O should be mobilized in different African countries, to ensure that vaccines are properly administered to African citizens without bias.
+
+* African countries should be well equipped with state-of-the-art medical tools and machines that can aid manage the Covid-19 pandemic.
 
 
 
